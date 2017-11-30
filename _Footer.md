@@ -1,2 +1,2 @@
-All texts were written or endorsed by *Anderson Dias*<br>
-[Twitter](https://twitter.com/extendsmymind) | [Medium](https://medium.com/little-programming-joys)
+All texts were written or endorsed by **Anderson Dias**<br>
+[Github](https://github.com/andersondias) | [Twitter](https://twitter.com/extendsmymind) | [Medium](https://medium.com/little-programming-joys)
