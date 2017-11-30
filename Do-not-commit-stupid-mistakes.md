@@ -30,7 +30,7 @@ class NamedParamsWorker
 end
 
 class NamedParamsWorkerTest < ActiveJob::TestCase
-  test "the truth" do
+  test "the fake truth" do
     NamedParamsWorker.new.perform(a: 1)
   end
 end
