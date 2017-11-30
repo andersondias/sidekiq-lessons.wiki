@@ -15,10 +15,10 @@ In the following lessons, I'm adding some edge and interesting cases that are no
 
 The lessons are going to be distributed in the following categories:
 
-* [Do not commit stupid mistakes]()
-* [Sidekiq Pro tips]()
-* [Sidekiq Enterprise gotchas]()
-* [Scaling up]()
-* [Danger zone]()
-* [Thinking outside of the box]()
+* [[Do not commit stupid mistakes]]
+* [[Sidekiq Pro tips]]
+* [[Sidekiq Enterprise gotchas]]
+* [[Scaling up]]
+* [[Danger zone]]
+* [[Thinking outside of the box]]
 
