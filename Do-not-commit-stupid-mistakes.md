@@ -10,9 +10,9 @@ With that in mind, we can move on.
 
 ## Content
 
-1. Don't be fooled by your unit tests
-1. Always parse date params
-1. Never trust that a job will be executed immediately
-1. Always cryptograph sensitive information
-1. Avoid using delay
-1. Be careful with logging
+1. [[Don't be fooled by your unit tests]]
+1. [[Always parse date params]]
+1. [[Never trust that a job will be executed immediately]]
+1. [[Always cryptograph sensitive information]]
+1. [[Avoid using delay]]
+1. [[Be careful with logging]]
