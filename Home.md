@@ -7,7 +7,9 @@ Welcome to my Sidekiq lessons! In this wiki, I'm going to share with you the mos
 
 [Sidekiq](https://github.com/mperham/sidekiq) is a well known Ruby background processing gem. When compared to its precursors, Sidekiq has been proved as faster and offered commercial features and support.
 
-Before going deeper into my lessons, I would like to recommend you to read the [Sidekiq wiki pages](https://github.com/mperham/sidekiq/wiki). Mike has written a vast amount of posts going through basic to advanced scenarios when using Sidekiq. Many of my learnings came from his original texts. In these lessons, I'm adding some edge and interesting cases that are not covered by his work.
+Before going deeper into my lessons, I would like to recommend you to read the [Sidekiq wiki pages](https://github.com/mperham/sidekiq/wiki). Mike has written a vast amount of posts going through basic to advanced scenarios when using Sidekiq. Many of my learnings came from his original texts.
+
+In the following lessons, I'm adding some edge and interesting cases that are not covered by his work.
 
 ## Contents
 
