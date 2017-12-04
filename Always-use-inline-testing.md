@@ -7,7 +7,7 @@
 1. [[Avoid using delay]]
 1. [[Be careful with logging]]
 
-### The problem
+## The problem
 
 What is wrong with the following worker and its spec?
 
@@ -32,7 +32,7 @@ Because of this, we've run into many unexpected behaviors for our workers during
 
 The root cause for such anomalous behavior is the way we test our workers. **By calling perform method directly you avoid Sidekiq's JSON dump phase and receive params as it is.**
 
-### The solution 
+## The solution
 
 Always prefer to use [Sidekiq's inline testing feature](https://github.com/mperham/sidekiq/wiki/Testing#testing-workers-inline) to avoid such kind of errors:
 
@@ -60,3 +60,7 @@ When you use inline testing job params are dumped to JSON and then restored to r
      ArgumentError:
        wrong number of arguments (given 1, expected 0)
 ```
+
+---
+
+Next: [[Always parse date params]]
