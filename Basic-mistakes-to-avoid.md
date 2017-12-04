@@ -10,7 +10,7 @@ With that in mind, we can move on.
 
 ## Content
 
-1. [Always use inline testing](#always-use-inline-testing)
+1. [[Always use inline testing]]
 1. [[Always parse date params]]
 1. [[Never trust that a job will be executed immediately]]
 1. [[Always cryptograph sensitive information]]
