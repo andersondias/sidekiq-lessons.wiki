@@ -63,4 +63,4 @@ When you use inline testing job params are dumped to JSON and then restored to r
 
 ---
 
-Next: [[Always parse date params]]
+Previous: [[Basic-mistakes-to-avoid]] | Next: [[Always parse date params]]
